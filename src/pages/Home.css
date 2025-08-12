@@ -1,0 +1,185 @@
+/* Home.css */
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.5s ease-in-out;
+}
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 24px;
+  border-radius:50%;
+}
+.prev {
+  left: 20px;
+}
+.next {
+  right: 20px;
+}
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+.bestseller-section {
+  background-color: #ede5f6;
+  text-align: center;
+  padding: 40px 20px;
+}
+.bestseller-section h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+.bestseller-section .highlight {
+  color: #e91e63; /* pink */
+}
+.bestseller-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+  width: 300px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.card button {
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.cake-category-section {
+  margin-top: 50px;
+  background-color: #fefefe;
+  padding: 40px 20px;
+}
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.section-header h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.section-header .highlight {
+  color: #e91e63;
+}
+.view-all-btn {
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+}
+.cake-category-list {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.cakeitem {
+  text-align: center;
+}
+.cakeitem img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #fbe2d5;
+}
+.cakeitem p {
+  margin-top: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+
+.cakecategorysection1 {
+ margin-top: 50px;
+  background-color:#E2DEF5;
+  padding: 40px 20px;
+}
+
+.sectionheader1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.sectionheader1 h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.sectionheader1 .highlight {
+  color: #e91e63;
+}
+
+.viewallbtn1 {
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cakecategorylist1 {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.cakeitem1 {
+  text-align: center;
+}
+
+.cakeitem1 img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #fbe2d5;
+}
+
+.cakeitem1 p {
+  margin-top: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.end{
+  height:120px;
+}
